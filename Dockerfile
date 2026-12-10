@@ -28,7 +28,8 @@ COPY public ./public
 COPY resources ./resources
 COPY storage ./storage
 COPY docker-entrypoint.sh /usr/local/bin/entrypoint.sh
-RUN mkdir -p storage/app/public \
+RUN chmod +x /usr/local/bin/entrypoint.sh \
+    && mkdir -p storage/app/public \
     storage/framework/cache/data \
     storage/framework/sessions \
     storage/framework/views \

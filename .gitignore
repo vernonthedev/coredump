@@ -19,3 +19,6 @@
 /storage/framework/sessions/
 /target
 Thumbs.db
+
+.vercel
+.env*
