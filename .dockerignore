@@ -18,4 +18,3 @@ tests
 Cargo.toml.orig
 Dockerfile
 .dockerignore
-docker-entrypoint.sh
